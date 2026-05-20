@@ -1,0 +1,13 @@
+# Copy to config.toml and fill in. See README for chat-id lookup.
+
+log_level = "INFO"
+
+# Each route: messages received in (source_platform, source_chat) are
+# forwarded to (sink_platform, sink_chat). Add as many routes as needed —
+# fan-out is expressed by adding multiple routes with the same source.
+
+[[routes]]
+source_platform = "telegram"
+source_chat = -1001234567890   # group/channel id (negative int), or "@public_handle"
+sink_platform = "telegram"
+sink_chat = -1009876543210

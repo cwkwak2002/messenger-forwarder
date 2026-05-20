@@ -1,0 +1,16 @@
+services:
+  forwarder:
+    image: ${IMAGE:-docker.io/your-dockerhub-user/messenger-forwarder:latest}
+    container_name: messenger-forwarder
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./config.toml:/app/config.toml:ro
+      - ./data:/app/data
+    stop_grace_period: 10s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"

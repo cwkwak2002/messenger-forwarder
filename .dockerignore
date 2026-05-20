@@ -1,0 +1,25 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.py[oc]
+build
+dist
+wheels
+*.egg-info
+
+# Local secrets and config — these are mounted at runtime, not baked in
+.env
+.env.*
+!.env.example
+config.toml
+data/
+*.session
+*.session-journal
+
+# Misc
+.python-version
+README.md
+.claude
+.vscode
+.idea
